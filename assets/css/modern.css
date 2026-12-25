@@ -2031,6 +2031,31 @@ textarea.form-control {
   .container {
     padding: 0 18px;
   }
+  .header-inner {
+    gap: 10px;
+  }
+  .brand {
+    font-size: 0.94rem;
+    gap: 8px;
+    white-space: nowrap;
+  }
+  .brand-mark {
+    width: 30px;
+    height: 30px;
+    font-size: 0.76rem;
+  }
+  .header-actions {
+    gap: 6px;
+  }
+  .header-resume-btn {
+    padding: 8px 11px;
+    font-size: 0.78rem;
+    gap: 5px;
+  }
+  .icon-btn {
+    width: 36px;
+    height: 36px;
+  }
   .impact-grid {
     grid-template-columns: 1fr 1fr;
     gap: 20px;

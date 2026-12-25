@@ -139,7 +139,7 @@
       period: "Jan 2026 – Present · Noida, India",
       type: "work",
       highlights: [
-        "Developing an interconnected suite of enterprise agricultural web applications for a global food & agriculture client.",
+        "Developing an interconnected suite of enterprise agricultural web applications for client McCain Foods Limited.",
         "Farm Link: Capturing and visualizing regional averages, landscape metrics, field analytics, and operational farm data.",
         "Regen Ag Survey (PWA): Progressive Web App supporting online and offline grower surveys with multi-language localization (i18n) and structured multi-tab data-capture workflows.",
         "EIQ & STIR Calculator: Standalone web calculator supporting Environmental Impact Quotient (EIQ) and Soil Tillage Intensity Rating (STIR) assessments.",
