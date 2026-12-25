@@ -132,21 +132,36 @@
      ------------------------------------------------------------------------ */
   const EXPERIENCES = [
     {
+      id: "techmahindra",
+      company: "Tech Mahindra Limited",
+      meta: "Jan 2026 – Present",
+      role: "Senior Software Engineer — Frontend Development",
+      period: "Jan 2026 – Present · Noida, India",
+      type: "work",
+      highlights: [
+        "Developing an interconnected suite of enterprise agricultural web applications for a global food & agriculture client.",
+        "Farm Link: Capturing and visualizing regional averages, landscape metrics, field analytics, and operational farm data.",
+        "Regen Ag Survey (PWA): Progressive Web App supporting online and offline grower surveys with multi-language localization (i18n) and structured multi-tab data-capture workflows.",
+        "EIQ & STIR Calculator: Standalone web calculator supporting Environmental Impact Quotient (EIQ) and Soil Tillage Intensity Rating (STIR) assessments.",
+        "Grower Portal: Executive reporting dashboard presenting aggregated grower metrics and regional trends to directors and leadership stakeholders."
+      ],
+      tags: ["Angular", "React", "TypeScript", "PWA", "Offline-First", "i18n", "Analytics"]
+    },
+    {
       id: "sutherland",
       company: "Sutherland Global Services",
       meta: "Dec 2023 – Oct 2025",
-      role: "Frontend Developer — React & Angular (SPA Development)",
+      role: "Frontend Developer — Angular & React",
       period: "Dec 2023 – Oct 2025 · 1 yr 11 mos",
       type: "work",
       highlights: [
-        "Developed and maintained enterprise-grade Angular and React single-page applications focusing on modular architecture and code reusability.",
-        "Built responsive UI components with Angular, React Hooks, TypeScript, ES6+, HTML5, and CSS3.",
-        "Implemented predictable state management using Redux in React and RxJS / Services in Angular.",
-        "Integrated RESTful APIs and streamlined data flow across complex UI layers.",
-        "Improved application load times through bundle optimization, lazy loading, and smart caching.",
-        "Refactored legacy components into clean, modern functional components inside Agile sprint cycles alongside UI/UX, QA, and backend teams."
+        "Developed and maintained enterprise-scale Angular and ReactJS applications for e-commerce and client-facing platforms with modular architecture.",
+        "Improved application load time by 30% using lazy loading, code splitting, bundling, and smart caching techniques.",
+        "Implemented unit and end-to-end testing with Jest, Cypress, Jasmine, and Karma, achieving 95% test coverage across browsers.",
+        "Integrated RESTful APIs and GraphQL services while managing predictable state with Redux, RxJS, and NgRx.",
+        "Refactored legacy components into modern functional components in Agile sprints and mentored junior developers on best practices."
       ],
-      tags: ["React", "Angular", "TypeScript", "Redux", "RxJS", "REST APIs", "Agile"]
+      tags: ["Angular", "React", "TypeScript", "Redux / NgRx", "GraphQL", "Jest / Cypress"]
     },
     {
       id: "plussaw",
@@ -156,29 +171,41 @@
       period: "Apr 2023 – Oct 2023 · 7 mos",
       type: "work",
       highlights: [
-        "Built reusable React and Angular UI modules for live web products including console.gluedin.io.",
-        "Worked daily with React Hooks, Context API, and custom Angular component patterns.",
-        "Ensured responsive, cross-browser compatible interfaces using modern CSS architecture.",
-        "Integrated backend APIs and refined UI interaction flows to create smoother user journeys.",
-        "Collaborated via Git, Bitbucket, and regular engineering code reviews."
+        "Built mobile-first, reusable ReactJS and Angular UI modules for live SaaS products including console.gluedin.io, reducing UI-related issues by ~20%.",
+        "Implemented predictable state management with Redux, React Hooks, and Context API, lowering state-related defects by ~20%.",
+        "Integrated third-party libraries and backend APIs into Angular dashboards while resolving cross-browser compatibility issues.",
+        "Collaborated through sprint planning, retrospectives, Git/Bitbucket workflows, and peer code reviews."
       ],
-      tags: ["React Hooks", "Context API", "Angular", "CSS3", "Git", "Bitbucket"]
+      tags: ["React Hooks", "Redux", "Context API", "Angular", "CSS3", "Bitbucket"]
     },
     {
       id: "aks",
       company: "AKS Interactive Pvt Ltd",
       meta: "Aug 2021 – Mar 2023",
-      role: "Frontend Developer — Angular, React, Shopify & WordPress",
+      role: "Frontend Developer — Angular, React & Shopify",
       period: "Aug 2021 – Mar 2023 · 1 yr 8 mos",
       type: "work",
       highlights: [
-        "Built Angular features for high-traffic products including careerwill.com.",
-        "Developed responsive React components for e-commerce storefronts and marketing platforms.",
-        "Delivered custom Shopify stores (zariiwalaa.com, happinesswithin.ca) using React-based theme components.",
-        "Translated Figma and PSD UI designs into clean, responsive code with HTML5, CSS3, and Bootstrap.",
-        "Integrated APIs, optimized UI performance, and managed CI workflows using Git and GitLab."
+        "Built Angular features and component-driven prototypes for high-traffic platforms including careerwill.com, reducing initial dev time by ~20%.",
+        "Delivered responsive ReactJS and Shopify storefronts (zariiwalaa.com, happinesswithin.ca) using custom React-based theme components.",
+        "Translated Figma and PSD designs into clean, responsive HTML5, CSS3, and Bootstrap code with API integration and performance tuning.",
+        "Managed version control and CI workflows using Git and GitLab."
       ],
       tags: ["Angular", "React", "Shopify", "WordPress", "Bootstrap", "GitLab"]
+    },
+    {
+      id: "ncr",
+      company: "NCR Services",
+      meta: "Feb 2020 – Jul 2021",
+      role: "Web Developer",
+      period: "Feb 2020 – Jul 2021 · 1 yr 6 mos",
+      type: "work",
+      highlights: [
+        "Built interactive, responsive landing pages for multiple client businesses using HTML5, CSS3, JavaScript, and Bootstrap.",
+        "Maintained cross-browser consistency and followed frontend best practices during peer code reviews.",
+        "Applied modern web design patterns to improve layout usability and visual clarity across client sites."
+      ],
+      tags: ["HTML5", "CSS3", "JavaScript", "Bootstrap", "Responsive UI"]
     },
     {
       id: "education",
